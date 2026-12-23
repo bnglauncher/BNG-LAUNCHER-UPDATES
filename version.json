@@ -1,0 +1,11 @@
+{
+  "versionCode": 2,
+  "versionName": "1.1",
+  "updateAvailable": true,
+  "downloadUrl": "https://github.com/bnglauncher/BNG-LAUNCHER-UPDATES/releases/latest/download/BNG_LAUNCHER.apk",
+  "releaseNotes": [
+    "Amelioration des performances",
+    "Correction de bugs",
+    "Nouvelles fonctionnalites"
+  ]
+}
